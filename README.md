@@ -31,6 +31,75 @@
 
 ---
 
+---
+
+<div align="center">
+
+## 🌐 Explore My Live Portfolio
+
+**Two experiences. One professional identity.**
+
+Choose how you want to explore my journey.
+
+<br>
+
+<a href="https://aaquif0731.github.io">
+  <img src="https://img.shields.io/badge/LAUNCH_INTERACTIVE_WEBSITE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Launch Interactive Website" />
+</a>
+
+<a href="https://aaquif0731.github.io/profile.html">
+  <img src="https://img.shields.io/badge/VIEW_PROFESSIONAL_PROFILE-181717?style=for-the-badge&logo=readme&logoColor=white" alt="View Professional Profile" />
+</a>
+
+<br><br>
+
+</div>
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
+### Interactive Experience
+
+Explore my digital particle avatar, animated visuals, optional synthetic voice narration and interactive professional topics.
+
+**Read. Listen. Interact.**
+
+[**Launch Interactive Website →**](https://aaquif0731.github.io)
+
+</td>
+<td width="50%" align="center" valign="top">
+
+### Professional Profile
+
+A modern, recruiter-friendly portfolio showcasing my projects, technical skills, education, experience and credentials.
+
+**Discover. Explore. Connect.**
+
+[**View Professional Profile →**](https://aaquif0731.github.io/profile.html)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+![Hosting](https://img.shields.io/badge/Hosting-GitHub_Pages-2EA44F?style=flat-square&logo=github)
+![Access](https://img.shields.io/badge/Access-Public-2563EB?style=flat-square)
+![Installation](https://img.shields.io/badge/Installation-Not_Required-181717?style=flat-square)
+
+**No installation. No registration. No downloads.**
+
+Accessible directly from your web browser.
+
+### Official Website
+
+**[https://aaquif0731.github.io](https://aaquif0731.github.io)**
+
+</div>
+
+---
+
 ## 01 — The Vision
 
 > A portfolio should be more than a collection of qualifications. It should be an experience.
@@ -45,27 +114,6 @@ No forced narration. No unnecessary complexity. Just a more engaging way to expl
 
 ---
 
-## 02 — Choose Your Experience
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Immersive Experience
-
-An interactive digital introduction featuring:
-
-- Animated particle graphics
-- Digital particle avatar
-- Synthetic voice narration
-- Interactive conversation topics
-- Optional audio playback
-- Accessible text-based information
-
-[**Enter the experience →**](https://aaquif0731.github.io)
-
-</td>
-<td width="50%" valign="top">
 
 ### Professional Profile
 
