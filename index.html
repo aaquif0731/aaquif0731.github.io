@@ -2,448 +2,1148 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#08090c">
+<meta name="author" content="Md Aaquif Ansari">
+<meta name="description" content="Explore the professional journey, projects and education of Md Aaquif Ansari.">
+<meta property="og:title" content="AAQUIF.DEV — Beyond the Resume">
+<meta property="og:description" content="Explore my work, education and digital identity.">
+<meta property="og:url" content="https://aaquif0731.github.io/">
+<link rel="canonical" href="https://aaquif0731.github.io/">
 
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+<title>Md Aaquif Ansari | Beyond the Resume</title>
 
-    <meta name="description"
-          content="Explore the professional world of Md Aaquif Ansari — Computer Science student, aspiring software engineer and technology enthusiast.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2308090c'/%3E%3Cpath d='M22 72 L43 24 L64 72 M31 53 H55' fill='none' stroke='white' stroke-width='6'/%3E%3Ccircle cx='76' cy='69' r='4' fill='white'/%3E%3C/svg%3E">
 
-    <meta name="theme-color" content="#030303">
+<style>
 
-    <title>Aaquif — Beyond the Résumé</title>
+:root {
+    color-scheme: dark;
+    --background: #08090c;
+    --panel: #10131a;
+    --text: #f2f3f7;
+    --muted: #c4cad6;
+    --border: #282d39;
+}
 
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
+* {
+    box-sizing: border-box;
+}
 
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com" crossorigin>
+html {
+    background: #08090c;
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
-          rel="stylesheet">
+body {
+    margin: 0;
+    background: #08090c;
+    color: #f2f3f7;
+    font-family: system-ui, -apple-system,
+        BlinkMacSystemFont, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
 
-    <link rel="stylesheet" href="css/style.css">
+h1, h2, h3, h4 {
+    color: #f2f3f7;
+}
 
+p {
+    color: #c4cad6;
+}
+
+a {
+    color: #dce7ff;
+}
+
+button, select {
+    font: inherit;
+}
+
+button, a, select {
+    touch-action: manipulation;
+}
+
+button:focus-visible,
+a:focus-visible,
+select:focus-visible {
+    outline: 2px solid #a9c9ff;
+    outline-offset: 4px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #08090cee;
+    border-bottom: 1px solid #252833;
+    backdrop-filter: blur(15px);
+}
+
+nav, main, footer {
+    max-width: 1120px;
+    margin: auto;
+    padding: 18px 24px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 13px;
+    color: #dce7ff;
+}
+
+nav .brand {
+    font-size: 28px;
+    font-weight: 800;
+    margin-right: auto;
+    color: white;
+}
+
+.hero {
+    text-align: center;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 0 50px;
+}
+
+canvas {
+    width: 100%;
+    display: block;
+}
+
+#universe {
+    height: 320px;
+    max-width: 650px;
+}
+
+#avatar {
+    height: 360px;
+}
+
+h1 {
+    font-size: clamp(54px, 9vw, 110px);
+    line-height: .98;
+    letter-spacing: -.075em;
+    margin: 18px 0;
+    font-weight: 500;
+}
+
+h2 {
+    font-size: clamp(28px, 4vw, 48px);
+    line-height: 1.15;
+    letter-spacing: -.04em;
+    margin: 12px 0 24px;
+}
+
+h3 {
+    margin: 0 0 10px;
+}
+
+small, .eyebrow {
+    color: #b5bfd1;
+    letter-spacing: .15em;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 24px 0;
+}
+
+.hero .actions {
+    justify-content: center;
+}
+
+.btn, button, select {
+    border: 1px solid #343947;
+    border-radius: 10px;
+    background: #151821;
+    color: #f4f5fa;
+    padding: 11px 17px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.primary {
+    background: #edf2ff;
+    color: #10131a;
+    border-color: #edf2ff;
+}
+
+button:disabled {
+    opacity: .4;
+    cursor: default;
+}
+
+button:hover:not(:disabled),
+.btn:hover {
+    border-color: #9daec8;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 20px;
+}
+
+.panel, .tile {
+    border: 1px solid #282d39;
+    border-radius: 20px;
+    background: #10131a;
+    padding: 24px;
+    color: #f2f3f7;
+}
+
+.avatar-panel {
+    text-align: center;
+    align-self: start;
+    position: sticky;
+    top: 100px;
+}
+
+.avatar-panel.speaking {
+    box-shadow: 0 0 40px #719fff22;
+}
+
+.topics, .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.topics button {
+    text-align: left;
+    font-size: 14px;
+}
+
+.topics button[aria-pressed="true"] {
+    border-color: #b9d1ff;
+    background: #26334b;
+}
+
+.content {
+    min-height: 180px;
+}
+
+.section {
+    padding: 48px 0;
+    border-bottom: 1px solid #252833;
+}
+
+.muted {
+    color: #a8afbf;
+}
+
+.art {
+    height: 180px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: radial-gradient(
+        circle, #344459, #11151e
+    );
+    color: #ffffff;
+    font-size: 28px;
+    letter-spacing: -1px;
+    margin-bottom: 18px;
+    overflow: hidden;
+}
+
+.art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.timeline {
+    border-left: 1px solid #414958;
+    padding-left: 24px;
+}
+
+footer {
+    font-size: 13px;
+    color: #a8afbf;
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+#status {
+    min-height: 28px;
+}
+
+.skip {
+    position: absolute;
+    left: -9999px;
+}
+
+.skip:focus {
+    left: 10px;
+    top: 10px;
+    z-index: 20;
+    background: white;
+    color: black;
+    padding: 10px;
+}
+
+@media (max-width: 760px) {
+
+    .layout, .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .avatar-panel {
+        position: static;
+    }
+
+    #avatar {
+        height: 240px;
+    }
+
+    #universe {
+        height: 240px;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    .panel {
+        padding: 18px;
+    }
+
+    main {
+        padding: 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+@media print {
+
+    :root {
+        color-scheme: light;
+    }
+
+    html, body {
+        background: white;
+        color: black;
+    }
+
+    h1, h2, h3, h4,
+    p, small, a, .muted {
+        color: #111111;
+    }
+
+    header, footer, .actions,
+    canvas, #landing, #experience {
+        display: none !important;
+    }
+
+    #profile {
+        display: block !important;
+    }
+
+    .tile {
+        background: white;
+        color: black;
+        border-color: #cccccc;
+        break-inside: avoid;
+    }
+
+    .art {
+        display: none;
+    }
+}
+
+</style>
 </head>
-
-<script src="js/assets.js" defer></script>
 
 <body>
 
-    <!-- Accessibility -->
+<a class="skip" href="#main">
+    Skip to content
+</a>
 
-    <a class="skip-link" href="#main">
-        Skip to main content
+<header>
+
+<nav>
+
+    <a class="brand" href="#home">A.</a>
+
+    <a href="profile.html">
+        Professional Profile
     </a>
 
-    <!-- Navigation -->
+    <a href="profile.html#projects">
+        Projects
+    </a>
 
-    <header class="navigation">
+    <a href="profile.html#contact">
+        Contact
+    </a>
 
-        <a href="index.html" class="brand">
-            A<span>.</span>
+    <a href="https://github.com/aaquif0731">
+        GitHub ↗
+    </a>
+
+</nav>
+
+</header>
+
+<main id="main">
+
+<!-- LANDING PAGE -->
+
+<section id="landing" class="hero">
+
+    <canvas id="universe"
+            aria-hidden="true"></canvas>
+
+    <small>
+        Md Aaquif Ansari · Guwahati, India
+    </small>
+
+    <h1>Beyond the<br>Resume.</h1>
+
+    <p>
+        Computer Science & Engineering student.
+        Curious builder.<br>
+        Explore my journey in your own way.
+    </p>
+
+    <div class="actions">
+
+        <button class="primary" id="explore">
+            Explore my world →
+        </button>
+
+        <a class="btn" href="profile.html">
+            View professional profile
         </a>
 
-        <div class="navigation-label">
-            INDEPENDENT DIGITAL EXPERIENCE
+        <a class="btn resume"
+           href="assets/resume.pdf" hidden>
+            View Resume ↗
+        </a>
+
+    </div>
+
+    <small>
+        Read or listen · Audio is always optional
+    </small>
+
+</section>
+
+<!-- INTERACTIVE EXPERIENCE -->
+
+<section id="experience" hidden>
+
+    <div class="actions">
+
+        <button id="back">← Home</button>
+
+        <a class="btn" href="profile.html">
+            Professional profile
+        </a>
+
+    </div>
+
+    <div class="layout">
+
+        <div class="panel avatar-panel">
+
+            <canvas id="avatar"
+                    aria-hidden="true"></canvas>
+
+            <h3>Md Aaquif Ansari</h3>
+
+            <small>Digital particle avatar</small>
+
+            <p id="status" role="status">
+                Audio is off
+            </p>
+
         </div>
 
-        <nav aria-label="Main navigation">
+        <div class="panel">
 
-            <a href="profile.html">
-                Profile
-            </a>
+            <small id="label"></small>
 
-            <a href="https://github.com/aaquif0731"
-               target="_blank"
-               rel="noopener noreferrer">
-                GitHub ↗
-            </a>
+            <h2 id="title" tabindex="-1"></h2>
 
-        </nav>
-
-    </header>
-
-    <main id="main">
-
-        <!-- Landing Experience -->
-
-        <section class="landing" id="landing">
-
-            <div class="ambient-glow"></div>
-
-            <div class="particle-stage">
-
-                <canvas id="particleCanvas"
-                        aria-hidden="true">
-                </canvas>
-
-                <div class="particle-core"></div>
-
-                <div class="stage-label">
-                    FIG. 01 — DIGITAL CONSCIOUSNESS
-                </div>
-
+            <div id="content"
+                 class="content"
+                 aria-live="polite">
             </div>
 
-            <div class="landing-content">
+            <div class="actions">
 
-                <div class="identity">
-
-                    <span class="status-dot"></span>
-
-                    MD AAQUIF ANSARI
-
-                </div>
-
-                <h1>
-                    Beyond the<br>
-                    <span>résumé.</span>
-                </h1>
-
-                <p class="introduction">
-
-                    Computer Science student.
-                    Curious builder.
-                    Aspiring software engineer.
-
-                </p>
-
-                <p class="description">
-
-                    An interactive journey through my
-                    education, experience, projects
-                    and ambitions.
-
-                </p>
-
-                <div class="landing-actions">
-
-                    <button id="exploreButton"
-                            class="button button-primary">
-
-                        Explore my world
-
-                        <span aria-hidden="true">↗</span>
-
-                    </button>
-
-                    <a href="profile.html"
-                       class="button button-secondary">
-
-                        View professional profile
-
-                    </a>
-
-                </div>
-
-                <div class="experience-note">
-
-                    <span>Explore freely.</span>
-
-                    <span>Listen or read.</span>
-
-                    <span>At your own pace.</span>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- Interactive Experience -->
-
-        <section id="experience"
-                 class="experience"
-                 hidden>
-
-            <div class="experience-header">
-
-                <button id="backButton"
-                        class="text-button">
-
-                    ← Back to home
-
+                <button class="primary" id="listen">
+                    ▶ Listen
                 </button>
 
-                <div class="experience-status">
+                <button id="pause">Pause</button>
 
-                    <span class="status-dot"></span>
+                <button id="stop">Stop</button>
 
-                    DIGITAL IDENTITY
+                <label>
+                    Speed
 
-                </div>
-
-                <a href="profile.html"
-                   class="text-button">
-
-                    Full profile ↗
-
-                </a>
+                    <select id="speed">
+                        <option value="0.8">0.8x</option>
+                        <option value="1" selected>1x</option>
+                        <option value="1.2">1.2x</option>
+                        <option value="1.5">1.5x</option>
+                    </select>
+                </label>
 
             </div>
 
-            <div class="experience-layout">
+            <p class="muted">
+                Optional browser-generated narration.
+            </p>
 
-                <!-- Digital Avatar -->
+            <h3>What would you like to know?</h3>
 
-                <div class="avatar-panel">
-
-                    <canvas id="avatarCanvas"
-                            aria-hidden="true">
-                    </canvas>
-
-                    <div class="avatar-identity">
-
-                        <h2>Md Aaquif Ansari</h2>
-
-                        <p>Interactive digital avatar</p>
-
-                    </div>
-
-                    <div id="voiceStatus"
-                         class="voice-status"
-                         role="status">
-
-                        Audio is off
-
-                    </div>
-
-                </div>
-
-                <!-- Professional Information -->
-
-                <div class="information-panel">
-
-                    <div id="topicLabel"
-                         class="topic-label">
-
-                        01 / INTRODUCTION
-
-                    </div>
-
-                    <h2 id="topicTitle">
-
-                        Get to know me.
-
-                    </h2>
-
-                    <div id="topicContent"
-                         class="topic-content"
-                         aria-live="polite">
-
-                        I'm Md Aaquif Ansari,
-                        a Computer Science and
-                        Engineering student exploring
-                        software, technology,
-                        entrepreneurship and innovation.
-
-                    </div>
-
-                    <!-- Audio Controls -->
-
-                    <div class="audio-controls">
-
-                        <button id="listenButton"
-                                class="audio-button">
-
-                            ▶ Listen
-
-                        </button>
-
-                        <button id="pauseButton"
-                                class="audio-button">
-
-                            Ⅱ Pause
-
-                        </button>
-
-                        <button id="stopButton"
-                                class="audio-button">
-
-                            ■ Stop
-
-                        </button>
-
-                        <label for="voiceSpeed">
-
-                            Speed
-
-                        </label>
-
-                        <select id="voiceSpeed">
-
-                            <option value="0.8">0.8×</option>
-
-                            <option value="1" selected>
-                                1×
-                            </option>
-
-                            <option value="1.2">1.2×</option>
-
-                            <option value="1.5">1.5×</option>
-
-                        </select>
-
-                    </div>
-
-                    <p class="audio-disclosure">
-
-                        Optional synthetic voice narration.
-                        Read or listen — your choice.
-
-                    </p>
-
-                    <!-- Topic Selection -->
-
-                    <div class="topic-navigation">
-
-                        <h3>
-
-                            What would you like to know?
-
-                        </h3>
-
-                        <div class="topic-grid">
-
-                            <button data-topic="about">
-
-                                <span>01</span>
-                                About me
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="education">
-
-                                <span>02</span>
-                                Education
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="experience">
-
-                                <span>03</span>
-                                Experience
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="skills">
-
-                                <span>04</span>
-                                Technical skills
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="projects">
-
-                                <span>05</span>
-                                Projects
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="certifications">
-
-                                <span>06</span>
-                                Certifications
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="entrepreneurship">
-
-                                <span>07</span>
-                                Entrepreneurship
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="ambitions">
-
-                                <span>08</span>
-                                Career ambitions
-                                <span>↗</span>
-
-                            </button>
-
-                            <button data-topic="contact">
-
-                                <span>09</span>
-                                Contact
-                                <span>↗</span>
-
-                            </button>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-    <!-- Footer -->
-
-    <footer class="footer">
-
-        <div class="footer-location">
-
-            <span class="status-dot"></span>
-
-            GUWAHATI, INDIA
+            <div class="topics" id="topics"></div>
 
         </div>
 
-        <div class="footer-socials">
+    </div>
 
-            <a href="https://github.com/aaquif0731"
-               target="_blank"
-               rel="noopener noreferrer">
+</section>
 
-                GitHub
+</main>
 
-            </a>
+<footer>
 
-            <a href="https://www.linkedin.com/in/mdaaquifansari"
-               target="_blank"
-               rel="noopener noreferrer">
+    <span>
+        © <span id="year"></span> Md Aaquif Ansari
+    </span>
 
-                LinkedIn
+    <a href="#home">Home</a>
 
-            </a>
+    <a href="profile.html">Professional Profile</a>
 
-            <a href="mailto:aaquif0731@gmail.com">
+    <a href="mailto:aaquif0731@gmail.com">Email</a>
 
-                Email
+</footer>
 
-            </a>
+<script>
 
-        </div>
+"use strict";
 
-        <div class="footer-credit">
+const $ = id => document.getElementById(id);
 
-            © <span id="year">2026</span> AAQUIF
+/* PROFESSIONAL INFORMATION */
 
-        </div>
+const data = {
 
-    </footer>
+    about: [
+        "About me",
+        "The person behind the code.",
+        "I am Md Aaquif Ansari, a Computer Science and Engineering student based in Guwahati, India. I am interested in software engineering, entrepreneurship and emerging technologies. I believe in learning through building and experimentation."
+    ],
 
-    <!-- JavaScript Modules -->
+    education: [
+        "Education",
+        "My academic journey.",
+        "The Assam Royal Global University — B.Tech Computer Science and Engineering, 2025–2029.\nB. Borooah College — Higher Secondary Science, 2022–2024.\nBlue Bell School — 2008–2022."
+    ],
 
-    <script src="js/particles.js" defer></script>
+    experience: [
+        "Experience",
+        "Beyond the classroom.",
+        "Denvey EduGrow — completed a 30-day full-stack development training and internship programme in 2026, including practical labs and project work.\nEntrepreneurship Development Cell — Executive Member since August 2026, contributing to events, workshops and student engagement.\nCareers360 — Campus Ambassador programme participation, 2026."
+    ],
 
-    <script src="js/voice.js" defer></script>
+    skills: [
+        "Technical skills",
+        "My evolving toolkit.",
+        "Programming foundations: C, C++, Python fundamentals, problem-solving and basic data structures.\nWeb development: HTML, CSS, JavaScript and full-stack foundations.\nCurrently exploring: APIs, backend systems, databases, servers, Git and cloud infrastructure."
+    ],
 
-    <script src="js/app.js" defer></script>
+    projects: [
+        "Projects",
+        "Turning ideas into reality.",
+        "Craftery — a website created for a local cafe in Guwahati.\nInfra Reach — an early-stage mobility and accessibility concept with an initial website prototype.\nAAQUIF.DEV — an interactive portfolio with particle graphics and optional synthetic narration."
+    ],
+
+    certifications: [
+        "Credentials",
+        "Always learning.",
+        "Denvey EduGrow — Full Stack Development Summer Training and Internship 2026.\nAquaSense Hackathon 2026 — participation.\nCareers360 Campus Ambassador — participation.\n9th Annual Youth Internet Governance Forum India — participation."
+    ],
+
+    entrepreneurship: [
+        "Entrepreneurship",
+        "Ideas with purpose.",
+        "Infra Reach explores mobility, accessibility and infrastructure challenges. It is currently at the concept and initial website prototype stage. I also contribute to the university Entrepreneurship Development Cell."
+    ],
+
+    ambitions: [
+        "Career ambitions",
+        "Engineering possibilities.",
+        "I aspire to develop practical software engineering expertise, with interests in web and application development, backend systems, cloud infrastructure, financial technology and quantitative engineering. I am open to internships and mentorship."
+    ],
+
+    contact: [
+        "Contact",
+        "Let's connect.",
+        "I am open to internship opportunities, collaborations and professional connections. You can reach me through email, LinkedIn or GitHub."
+    ]
+};
+
+function contactLinks() {
+
+    const p = document.createElement("p");
+
+    const links = [
+        ["Email", "mailto:aaquif0731@gmail.com"],
+        ["LinkedIn", "https://www.linkedin.com/in/mdaaquifansari"],
+        ["GitHub", "https://github.com/aaquif0731"]
+    ];
+
+    for (const [name, url] of links) {
+
+        const a = document.createElement("a");
+
+        a.href = url;
+        a.textContent = name + " ↗";
+        a.style.marginRight = "16px";
+
+        p.append(a);
+    }
+
+    return p;
+}
+
+function paragraphs(element, text) {
+
+    element.replaceChildren();
+
+    for (const line of text.split("\n")) {
+
+        const p = document.createElement("p");
+
+        p.textContent = line;
+
+        element.append(p);
+    }
+}
+
+/* VOICE ENGINE */
+
+let active = "about";
+let state = "idle";
+let token = 0;
+let utterance;
+
+const supported =
+    "speechSynthesis" in window &&
+    "SpeechSynthesisUtterance" in window;
+
+const synth =
+    supported ? window.speechSynthesis : null;
+
+function audioUI(message) {
+
+    $("status").textContent = message;
+
+    $("listen").disabled =
+        !supported || state === "speaking";
+
+    $("listen").textContent =
+        state === "paused" ? "▶ Resume" : "▶ Listen";
+
+    $("pause").disabled =
+        !supported || state !== "speaking";
+
+    $("stop").disabled =
+        !supported || state === "idle";
+
+    document.querySelector(".avatar-panel")
+        .classList.toggle(
+            "speaking",
+            state === "speaking"
+        );
+}
+
+function stop() {
+
+    token++;
+    state = "idle";
+
+    if (synth) synth.cancel();
+
+    utterance = null;
+
+    audioUI(
+        supported
+        ? "Audio is off"
+        : "Voice unavailable — reading mode"
+    );
+}
+
+function speak() {
+
+    if (!supported) return;
+
+    if (state === "paused") {
+
+        synth.resume();
+        state = "speaking";
+        audioUI("Speaking");
+
+        return;
+    }
+
+    stop();
+
+    const id = token;
+
+    utterance = new SpeechSynthesisUtterance(
+        data[active][2]
+    );
+
+    const voices = synth.getVoices();
+
+    const voice = voices.find(v =>
+        /Google UK English Male|Daniel|Microsoft Ryan/i
+            .test(v.name)
+    ) || voices.find(v => /^en/i.test(v.lang));
+
+    if (voice) utterance.voice = voice;
+
+    utterance.lang = voice?.lang || "en-GB";
+
+    utterance.rate = Number($("speed").value);
+
+    utterance.onstart = () => {
+
+        if (id === token) {
+
+            state = "speaking";
+            audioUI("Speaking");
+        }
+    };
+
+    utterance.onend = () => {
+
+        if (id === token) {
+
+            state = "idle";
+            audioUI("Narration complete");
+        }
+    };
+
+    utterance.onerror = () => {
+
+        if (id === token) {
+
+            state = "idle";
+            audioUI("Audio unavailable — please read");
+        }
+    };
+
+    state = "speaking";
+
+    audioUI("Preparing narration");
+
+    try {
+
+        synth.speak(utterance);
+
+    } catch {
+
+        stop();
+    }
+}
+
+$("listen").onclick = speak;
+
+$("pause").onclick = () => {
+
+    if (synth && state === "speaking") {
+
+        synth.pause();
+
+        state = "paused";
+
+        audioUI("Paused");
+    }
+};
+
+$("stop").onclick = stop;
+
+$("speed").onchange = stop;
+
+window.addEventListener("pagehide", stop);
+
+document.addEventListener(
+    "visibilitychange",
+    () => {
+
+        if (document.hidden) stop();
+    }
+);
+
+/* TOPIC NAVIGATION */
+
+for (const [key, topic] of Object.entries(data)) {
+
+    const button = document.createElement("button");
+
+    button.textContent = topic[0];
+
+    button.dataset.topic = key;
+
+    button.setAttribute("aria-pressed", "false");
+
+    button.onclick = () => {
+
+        location.hash = key;
+    };
+
+    $("topics").append(button);
+}
+
+function route() {
+
+    stop();
+
+    const hash = location.hash.slice(1) || "home";
+
+    const interactive =
+        Object.prototype.hasOwnProperty.call(data, hash);
+
+    $("landing").hidden = interactive;
+
+    $("experience").hidden = !interactive;
+
+    if (interactive) {
+
+        active = hash;
+
+        const topic = data[active];
+
+        $("label").textContent = topic[0];
+
+        $("title").textContent = topic[1];
+
+        paragraphs($("content"), topic[2]);
+
+        if (active === "contact") {
+
+            $("content").append(contactLinks());
+        }
+
+        for (const button of $("topics").children) {
+
+            button.setAttribute(
+                "aria-pressed",
+                String(button.dataset.topic === active)
+            );
+        }
+
+        $("title").focus({
+            preventScroll: true
+        });
+    }
+
+    window.scrollTo(0, 0);
+}
+
+$("explore").onclick = () => {
+
+    location.hash = "about";
+};
+
+$("back").onclick = () => {
+
+    location.hash = "home";
+};
+
+window.addEventListener("hashchange", route);
+
+document.addEventListener("keydown", event => {
+
+    if (
+        event.key === "Escape" &&
+        !$("experience").hidden
+    ) {
+
+        location.hash = "home";
+    }
+});
+
+/* OPTIONAL RESUME */
+
+async function checkResume() {
+
+    try {
+
+        const response = await fetch(
+            "assets/resume.pdf",
+            { method: "HEAD" }
+        );
+
+        const type =
+            response.headers.get("content-type") || "";
+
+        if (response.ok && type.includes("pdf")) {
+
+            document.querySelectorAll(".resume")
+                .forEach(link => link.hidden = false);
+        }
+
+    } catch {
+
+        // The website works without the optional PDF.
+    }
+}
+
+checkResume();
+
+/* PARTICLE ENGINE */
+
+const reduced = matchMedia(
+    "(prefers-reduced-motion: reduce)"
+);
+
+function scene(canvas, head) {
+
+    const ctx = canvas.getContext("2d");
+
+    if (!ctx) return;
+
+    const particles = [];
+
+    const mobile = window.innerWidth < 760;
+
+    const count = head
+        ? (mobile ? 2400 : 4200)
+        : (mobile ? 1600 : 2800);
+
+    for (let i = 0; i < count; i++) {
+
+        const y = 1 - 2 * (i + .5) / count;
+
+        const angle = i * 2.399963;
+
+        const radius = Math.sqrt(1 - y * y);
+
+        let x = radius * Math.cos(angle);
+
+        let z = radius * Math.sin(angle);
+
+        let yy = y;
+
+        if (head) {
+
+            x *= .72 * (
+                1 - .22 * Math.max(0, -y)
+            );
+
+            yy *= 1.15;
+
+            z *= .78;
+
+            if (z > 0) {
+
+                const eye = Math.exp(
+                    -(
+                        (Math.abs(x) - .27) ** 2 / .012
+                        + (y - .23) ** 2 / .012
+                    )
+                );
+
+                const nose = Math.exp(
+                    -(
+                        x * x / .018
+                        + (y - .02) ** 2 / .055
+                    )
+                );
+
+                const mouth = Math.exp(
+                    -(
+                        x * x / .08
+                        + (y + .32) ** 2 / .006
+                    )
+                );
+
+                z += .16 * nose
+                    - .12 * eye
+                    - .06 * mouth;
+            }
+        }
+
+        particles.push([
+            x, yy, z,
+            .35 + Math.random() * .65
+        ]);
+    }
+
+    let pointer = 0;
+
+    canvas.addEventListener(
+        "pointermove",
+        event => {
+
+            pointer = (
+                event.offsetX / canvas.clientWidth - .5
+            ) * .6;
+        }
+    );
+
+    canvas.addEventListener(
+        "pointerleave",
+        () => pointer = 0
+    );
+
+    function draw(timeStamp) {
+
+        if (
+            !canvas.offsetWidth ||
+            document.hidden
+        ) return;
+
+        const w = canvas.clientWidth;
+        const h = canvas.clientHeight;
+
+        const d = Math.min(
+            devicePixelRatio || 1, 2
+        );
+
+        if (
+            canvas.width !== Math.round(w * d) ||
+            canvas.height !== Math.round(h * d)
+        ) {
+
+            canvas.width = Math.round(w * d);
+
+            canvas.height = Math.round(h * d);
+        }
+
+        ctx.setTransform(d, 0, 0, d, 0, 0);
+
+        ctx.clearRect(0, 0, w, h);
+
+        const time = reduced.matches
+            ? 0
+            : timeStamp * .001;
+
+        const angle = head
+            ? Math.sin(time * .5) * .23 + pointer
+            : time * .18 + pointer;
+
+        const c = Math.cos(angle);
+
+        const s = Math.sin(angle);
+
+        const scale = Math.min(w, h) * .36;
+
+        for (const [x, y, z, brightness] of particles) {
+
+            const xx = x * c + z * s;
+
+            const zz = z * c - x * s;
+
+            const speaking =
+                head &&
+                state === "speaking" &&
+                !reduced.matches;
+
+            const jaw =
+                speaking && y < -.25
+                ? Math.sin(time * 15) * .025
+                : 0;
+
+            const perspective = 3 / (3 - zz);
+
+            const px =
+                w / 2 + xx * scale * perspective;
+
+            const py =
+                h / 2 -
+                (y + jaw) * scale * perspective;
+
+            const opacity = Math.max(
+                .07,
+                brightness * (.55 + zz * .32)
+            );
+
+            ctx.fillStyle =
+                `rgba(221,232,255,${opacity})`;
+
+            const size = Math.max(
+                .6,
+                perspective * brightness * 1.7
+            );
+
+            ctx.fillRect(px, py, size, size);
+        }
+    }
+
+    return draw;
+}
+
+const draws = [
+
+    scene($("universe"), false),
+
+    scene($("avatar"), true)
+];
+
+let last = 0;
+
+function frame(time) {
+
+    if (time - last > 32) {
+
+        draws.forEach(draw => draw?.(time));
+
+        last = time;
+    }
+
+    requestAnimationFrame(frame);
+}
+
+requestAnimationFrame(frame);
+
+$("year").textContent =
+    new Date().getFullYear();
+
+route();
+
+</script>
 
 </body>
 </html>
