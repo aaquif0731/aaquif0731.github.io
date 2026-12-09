@@ -2,1495 +2,446 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Md Aaquif Ansari — Computer Science student, curious builder and aspiring software engineer.">
-<meta name="theme-color" content="#08090c">
-<title>AAQUIF.DEV — The Digital Lab</title>
+    <meta charset="UTF-8">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2308090c'/%3E%3Ctext x='10' y='45' font-size='36' fill='%23c4ff75' font-family='monospace'%3EA/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
-<style>
-:root {
-  --bg: #08090c;
-  --surface: #101216;
-  --surface2: #17191e;
-  --text: #f2f3f5;
-  --muted: #969ca7;
-  --accent: #c4ff75;
-  --line: #292c33;
-  --mono: 'JetBrains Mono', monospace;
-  --heading: 'Space Grotesk', sans-serif;
-}
+    <meta name="description"
+          content="Explore the professional world of Md Aaquif Ansari — Computer Science student, aspiring software engineer and technology enthusiast.">
 
-[data-theme="light"] {
-  --bg: #f4f5f1;
-  --surface: #ffffff;
-  --surface2: #e9ece6;
-  --text: #161b14;
-  --muted: #555d54;
-  --accent: #426b12;
-  --line: #d3d8cf;
-}
+    <meta name="theme-color" content="#030303">
 
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+    <title>Aaquif — Beyond the Résumé</title>
 
-body {
-  margin: 0;
-  background: var(--bg);
-  color: var(--text);
-  font-family: 'Inter', sans-serif;
-  line-height: 1.65;
-  transition: background .3s, color .3s;
-}
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
 
-button, input { font: inherit; }
-button, a { -webkit-tap-highlight-color: transparent; }
-button { cursor: pointer; }
-a { color: inherit; text-decoration: none; }
-button:focus-visible, a:focus-visible, input:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 4px;
-}
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
 
-::selection { background: var(--accent); color: var(--bg); }
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
 
-#network {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-  opacity: .35;
-}
+    <link rel="stylesheet" href="css/style.css">
 
-.container {
-  width: min(1200px, 90%);
-  margin: auto;
-}
-
-header {
-  position: sticky;
-  top: 0;
-  z-index: 50;
-  border-bottom: 1px solid var(--line);
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: blur(20px);
-}
-
-nav {
-  min-height: 74px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  font-family: var(--mono);
-  font-weight: 500;
-  letter-spacing: -1px;
-}
-
-.logo-mark {
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  color: var(--accent);
-  padding: 6px 10px;
-  font-size: 20px;
-}
-
-.nav-links {
-  display: flex;
-  align-items: center;
-  gap: 30px;
-  color: var(--muted);
-  font-size: 13px;
-}
-
-.nav-links a:hover { color: var(--accent); }
-
-.nav-actions { display: flex; gap: 8px; }
-
-.icon-btn {
-  border: 1px solid var(--line);
-  background: var(--surface);
-  color: var(--text);
-  border-radius: 7px;
-  padding: 8px 13px;
-  font-family: var(--mono);
-  font-size: 12px;
-}
-
-.hero {
-  position: relative;
-  min-height: 85vh;
-  display: flex;
-  align-items: center;
-  overflow: hidden;
-  border-bottom: 1px solid var(--line);
-  background-image:
-    linear-gradient(var(--line) 1px, transparent 1px),
-    linear-gradient(90deg, var(--line) 1px, transparent 1px);
-  background-size: 65px 65px;
-}
-
-.hero-inner {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  grid-template-columns: 1.1fr .9fr;
-  align-items: center;
-  gap: 20px;
-  padding: 90px 0;
-}
-
-.status {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  border: 1px solid var(--line);
-  border-radius: 30px;
-  padding: 7px 14px;
-  font-family: var(--mono);
-  color: var(--accent);
-  background: var(--bg);
-  font-size: 10px;
-  letter-spacing: 1px;
-}
-
-.status-dot {
-  width: 7px;
-  height: 7px;
-  background: var(--accent);
-  border-radius: 50%;
-  box-shadow: 0 0 15px var(--accent);
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-  50% { opacity: .35; }
-}
-
-h1, h2, h3 {
-  font-family: var(--heading);
-  line-height: 1.1;
-}
-
-h1 {
-  font-size: clamp(60px, 8vw, 120px);
-  letter-spacing: -.075em;
-  margin: 35px 0 20px;
-  font-weight: 700;
-}
-
-h1 span { color: var(--accent); }
-
-.hero-subtitle {
-  font-size: 19px;
-  font-weight: 500;
-  margin-bottom: 12px;
-}
-
-.hero-description {
-  color: var(--muted);
-  max-width: 510px;
-  font-size: 15px;
-}
-
-.buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 30px;
-}
-
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  padding: 13px 22px;
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  background: var(--surface);
-  color: var(--text);
-  font-size: 13px;
-  font-weight: 600;
-  transition: transform .2s, border-color .2s;
-}
-
-.btn:hover {
-  transform: translateY(-3px);
-  border-color: var(--accent);
-}
-
-.primary {
-  background: var(--accent);
-  color: var(--bg);
-  border-color: var(--accent);
-}
-
-.sphere-container {
-  position: relative;
-  min-width: 0;
-  display: grid;
-  place-items: center;
-}
-
-#sphere {
-  width: 100%;
-  max-width: 510px;
-  aspect-ratio: 1;
-  filter: drop-shadow(0 0 25px #a3e63530);
-}
-
-.sphere-label {
-  position: absolute;
-  bottom: 0;
-  right: 10px;
-  font-family: var(--mono);
-  font-size: 10px;
-  color: var(--muted);
-  letter-spacing: 2px;
-}
-
-.hero-footer {
-  position: absolute;
-  bottom: 20px;
-  left: 5%;
-  right: 5%;
-  display: flex;
-  justify-content: space-between;
-  color: var(--muted);
-  font-family: var(--mono);
-  font-size: 10px;
-}
-
-section.content-section { padding: 100px 0; }
-
-.section-index {
-  font-family: var(--mono);
-  color: var(--accent);
-  font-size: 11px;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
-
-.section-title {
-  font-size: clamp(35px, 5vw, 65px);
-  letter-spacing: -.055em;
-  margin: 0 0 18px;
-}
-
-.section-description {
-  color: var(--muted);
-  max-width: 620px;
-  margin-bottom: 40px;
-}
-
-.bento {
-  display: grid;
-  grid-template-columns: repeat(12, 1fr);
-  gap: 15px;
-}
-
-.panel {
-  border: 1px solid var(--line);
-  background: var(--surface);
-  border-radius: 12px;
-  padding: 28px;
-  position: relative;
-  overflow: hidden;
-  transition: border-color .3s, transform .3s;
-}
-
-.panel:hover {
-  border-color: var(--accent);
-  transform: translateY(-3px);
-}
-
-.span-7 { grid-column: span 7; }
-.span-5 { grid-column: span 5; }
-.span-6 { grid-column: span 6; }
-
-.panel-label {
-  font: 10px var(--mono);
-  color: var(--muted);
-  letter-spacing: 2px;
-}
-
-.panel h3 {
-  font-size: 30px;
-  letter-spacing: -1px;
-  margin: 20px 0 12px;
-}
-
-.panel p { color: var(--muted); font-size: 14px; }
-
-.panel-graphic {
-  height: 140px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.code-graphic {
-  font-family: var(--mono);
-  font-size: clamp(45px, 8vw, 85px);
-  color: var(--accent);
-  letter-spacing: -10px;
-  text-shadow: 0 0 40px #a3e63530;
-}
-
-.architecture {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  gap: 8px;
-}
-
-.node {
-  flex: 1;
-  text-align: center;
-  padding: 16px 5px;
-  border: 1px solid var(--line);
-  background: var(--bg);
-  border-radius: 8px;
-  color: var(--accent);
-  font: 11px var(--mono);
-}
-
-.connection {
-  width: 22px;
-  border-top: 1px dashed var(--accent);
-}
-
-.chips {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
-}
-
-.chip {
-  font: 11px var(--mono);
-  border: 1px solid var(--line);
-  border-radius: 5px;
-  padding: 6px 10px;
-  color: var(--muted);
-}
-
-.project-filters {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 25px;
-}
-
-.filter {
-  border: 1px solid var(--line);
-  border-radius: 6px;
-  padding: 9px 16px;
-  background: var(--surface);
-  color: var(--muted);
-  font-size: 12px;
-}
-
-.filter.active {
-  background: var(--accent);
-  color: var(--bg);
-  border-color: var(--accent);
-}
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-}
-
-.project-card {
-  padding: 0;
-  display: flex;
-  flex-direction: column;
-}
-
-.project-art {
-  height: 190px;
-  display: grid;
-  place-items: center;
-  position: relative;
-  overflow: hidden;
-  border-bottom: 1px solid var(--line);
-  background-image:
-    linear-gradient(#ffffff0b 1px, transparent 1px),
-    linear-gradient(90deg, #ffffff0b 1px, transparent 1px);
-  background-size: 25px 25px;
-}
-
-.cafe { background-color: #302219; color: #f2d1a3; }
-.infra { background-color: #102d28; color: #93e4be; }
-.portfolio { background-color: #161b25; color: #c4ff75; }
-
-.project-art strong {
-  font: 700 32px var(--heading);
-  letter-spacing: -2px;
-}
-
-.project-art small {
-  position: absolute;
-  bottom: 12px;
-  left: 16px;
-  font: 9px var(--mono);
-  letter-spacing: 2px;
-}
-
-.project-content { padding: 24px; flex: 1; }
-.project-content h3 { margin-top: 14px; font-size: 26px; }
-
-.project-link {
-  display: inline-block;
-  margin-top: 15px;
-  color: var(--accent);
-  font-size: 12px;
-}
-
-.project-status {
-  color: var(--accent);
-  font: 10px var(--mono);
-}
-
-.terminal {
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  overflow: hidden;
-  background: #090b0f;
-  color: #d7dde6;
-  font-family: var(--mono);
-}
-
-.terminal-header {
-  background: #17191e;
-  padding: 15px 20px;
-  display: flex;
-  align-items: center;
-  gap: 7px;
-  border-bottom: 1px solid #292c33;
-}
-
-.dot { width: 10px; height: 10px; border-radius: 50%; }
-.red { background: #ff605c; }
-.yellow { background: #ffbd44; }
-.green { background: #00ca4e; }
-
-.terminal-name {
-  flex: 1;
-  text-align: center;
-  font-size: 11px;
-  color: #9298a4;
-}
-
-.terminal-body {
-  padding: 25px;
-  font-size: 13px;
-}
-
-#terminalOutput {
-  height: 260px;
-  overflow-y: auto;
-  white-space: pre-wrap;
-  overflow-wrap: anywhere;
-  margin-bottom: 15px;
-}
-
-.terminal-input-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.prompt { color: #c4ff75; flex-shrink: 0; }
-
-#terminalInput {
-  flex: 1;
-  min-width: 0;
-  background: transparent;
-  color: #f2f3f5;
-  border: 0;
-  outline: none;
-  font-family: var(--mono);
-}
-
-.command-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 15px;
-}
-
-.command-buttons button {
-  background: #17191e;
-  color: #b6becb;
-  border: 1px solid #292c33;
-  border-radius: 5px;
-  font: 11px var(--mono);
-  padding: 7px 12px;
-}
-
-.timeline {
-  border-left: 1px solid var(--line);
-  margin-left: 10px;
-  padding-left: 30px;
-}
-
-.timeline-item {
-  position: relative;
-  padding: 0 0 35px;
-}
-
-.timeline-item::before {
-  content: "";
-  position: absolute;
-  left: -36px;
-  top: 5px;
-  width: 10px;
-  height: 10px;
-  background: var(--accent);
-  border-radius: 50%;
-}
-
-.timeline-item h3 { margin: 8px 0; font-size: 23px; }
-.timeline-item p { color: var(--muted); margin: 0; }
-.timeline-item small { color: var(--accent); font-family: var(--mono); }
-
-.about-layout {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 50px;
-}
-
-.contact-panel {
-  padding: 65px 40px;
-  text-align: center;
-  background: radial-gradient(ellipse at bottom, #a3e63515, transparent 70%), var(--surface);
-}
-
-.contact-panel .section-description { margin: 20px auto; }
-.contact-panel .buttons { justify-content: center; }
-
-footer {
-  border-top: 1px solid var(--line);
-  padding: 25px 0;
-  color: var(--muted);
-  font: 11px var(--mono);
-}
-
-.footer-inner {
-  display: flex;
-  justify-content: space-between;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-dialog {
-  width: min(500px, 90vw);
-  max-height: 80vh;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  padding: 20px;
-  background: var(--surface);
-  color: var(--text);
-}
-
-dialog::backdrop {
-  background: #0009;
-  backdrop-filter: blur(7px);
-}
-
-#commandSearch {
-  width: 100%;
-  background: var(--bg);
-  color: var(--text);
-  border: 1px solid var(--line);
-  border-radius: 7px;
-  padding: 14px;
-  margin-bottom: 15px;
-}
-
-.palette-item {
-  display: flex;
-  width: 100%;
-  justify-content: space-between;
-  background: transparent;
-  border: 0;
-  border-radius: 6px;
-  color: var(--text);
-  padding: 12px;
-  text-align: left;
-  font-size: 13px;
-}
-
-.palette-item:hover { background: var(--surface2); }
-
-.close-palette {
-  margin-top: 15px;
-  color: var(--muted);
-  font-size: 12px;
-}
-
-[hidden] { display: none !important; }
-
-.reveal {
-  opacity: 0;
-  transform: translateY(22px);
-  transition: opacity .7s, transform .7s;
-}
-
-.reveal.visible { opacity: 1; transform: none; }
-
-@media (max-width: 800px) {
-  .nav-links { display: none; }
-  .hero-inner { grid-template-columns: 1fr; padding: 65px 0; }
-  .hero { min-height: auto; }
-  .sphere-container { max-width: 330px; margin: auto; }
-  .span-7, .span-5, .span-6 { grid-column: span 12; }
-  .project-grid, .about-layout { grid-template-columns: 1fr; }
-  section.content-section { padding: 65px 0; }
-  .hero-footer { font-size: 8px; }
-  .panel { padding: 22px; }
-  .project-card { padding: 0; }
-  .terminal-body { padding: 15px; font-size: 11px; }
-  .contact-panel { padding: 40px 20px; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation: none !important;
-    transition: none !important;
-    scroll-behavior: auto !important;
-  }
-  .reveal { opacity: 1; transform: none; }
-}
-</style>
 </head>
 
 <body>
 
-<header>
-  <nav class="container">
-    <a class="logo" href="#home">
-      <span class="logo-mark">A/</span>
-      AAQUIF.DEV
+    <!-- Accessibility -->
+
+    <a class="skip-link" href="#main">
+        Skip to main content
     </a>
 
-    <div class="nav-links">
-      <a href="#work">Work</a>
-      <a href="#lab">Lab</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </div>
+    <!-- Navigation -->
 
-    <div class="nav-actions">
-      <button class="icon-btn" id="themeToggle"
-        aria-label="Toggle color theme">◐</button>
-      <button class="icon-btn" id="openPalette"
-        aria-label="Open command palette">⌘ K</button>
-    </div>
-  </nav>
-</header>
+    <header class="navigation">
 
-<main>
-
-<section class="hero" id="home">
-  <canvas id="network" aria-hidden="true"></canvas>
-
-  <div class="container hero-inner">
-    <div>
-      <div class="status">
-        <span class="status-dot"></span>
-        AVAILABLE FOR INTERNSHIPS
-      </div>
-
-      <h1>Curiosity.<br>Code.<br><span>Creation.</span></h1>
-
-      <div class="hero-subtitle">Md Aaquif Ansari</div>
-
-      <p class="hero-description">
-        Computer Science student exploring the intersection
-        of design, software and infrastructure. Building my
-        way from curiosity to engineering.
-      </p>
-
-      <div class="buttons">
-        <a href="#work" class="btn primary">Explore my work ↗</a>
-        <a href="https://github.com/aaquif0731"
-          class="btn" target="_blank"
-          rel="noopener noreferrer">GitHub ↗</a>
-      </div>
-    </div>
-
-    <div class="sphere-container">
-      <canvas id="sphere" aria-label="Animated rotating wireframe sphere"></canvas>
-      <span class="sphere-label">FIG.01 / DIGITAL EXPLORATION</span>
-    </div>
-  </div>
-
-  <div class="hero-footer">
-    <span>26.1° N / GUWAHATI, INDIA</span>
-    <span>SCROLL TO EXPLORE ↓</span>
-  </div>
-</section>
-
-<section class="content-section container" id="engineering">
-  <div class="section-index">01 / EXPLORATION</div>
-  <h2 class="section-title">A builder's mindset.</h2>
-
-  <p class="section-description">
-    Exploring how digital experiences are designed,
-    developed and delivered. These are the disciplines
-    I am working towards learning.
-  </p>
-
-  <div class="bento">
-
-    <article class="panel span-7 reveal">
-      <div class="panel-label">01 — WEB ENGINEERING</div>
-      <div class="panel-graphic code-graphic">&lt;/&gt;</div>
-      <h3>Building for the web.</h3>
-      <p>
-        Exploring responsive interfaces, interactive
-        experiences and modern web applications.
-      </p>
-      <div class="chips">
-        <span class="chip">HTML</span>
-        <span class="chip">CSS</span>
-        <span class="chip">JavaScript</span>
-        <span class="chip">React — planned</span>
-      </div>
-    </article>
-
-    <article class="panel span-5 reveal">
-      <div class="panel-label">02 — INFRASTRUCTURE</div>
-      <div class="panel-graphic">
-        <div class="architecture">
-          <div class="node">CLIENT</div>
-          <div class="connection"></div>
-          <div class="node">API</div>
-          <div class="connection"></div>
-          <div class="node">DATA</div>
-        </div>
-      </div>
-      <h3>Beyond the interface.</h3>
-      <p>
-        Understanding the systems, servers and networks
-        that power digital products.
-      </p>
-      <div class="chips">
-        <span class="chip">Linux</span>
-        <span class="chip">REST APIs</span>
-        <span class="chip">Cloud</span>
-      </div>
-    </article>
-
-    <article class="panel span-6 reveal">
-      <div class="panel-label">03 — APPLICATIONS</div>
-      <h3>Ideas into applications.</h3>
-      <p>
-        Learning how to create useful mobile and web
-        applications with thoughtful user experiences.
-      </p>
-      <div class="chips">
-        <span class="chip">Mobile Development</span>
-        <span class="chip">UI / UX</span>
-        <span class="chip">Prototyping</span>
-      </div>
-    </article>
-
-    <article class="panel span-6 reveal">
-      <div class="panel-label">04 — SOFTWARE & AUTOMATION</div>
-      <h3>Make things work better.</h3>
-      <p>
-        Interested in practical software, developer
-        tools, AI-assisted workflows and automation.
-      </p>
-      <div class="chips">
-        <span class="chip">Python</span>
-        <span class="chip">Algorithms</span>
-        <span class="chip">Automation</span>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<section class="content-section container" id="work">
-  <div class="section-index">02 / SELECTED WORK</div>
-  <h2 class="section-title">From idea to interface.</h2>
-
-  <p class="section-description">
-    A growing collection of projects, experiments
-    and early-stage concepts.
-  </p>
-
-  <div class="project-filters">
-    <button class="filter active" data-filter="all"
-      aria-pressed="true">All projects</button>
-    <button class="filter" data-filter="web"
-      aria-pressed="false">Web</button>
-    <button class="filter" data-filter="prototype"
-      aria-pressed="false">Prototypes</button>
-  </div>
-
-  <div class="project-grid">
-
-    <article class="panel project-card" data-category="web">
-      <div class="project-art cafe">
-        <strong>Craftery.</strong>
-        <small>01 / DIGITAL PRESENCE</small>
-      </div>
-      <div class="project-content">
-        <div class="project-status">WEBSITE PROJECT</div>
-        <h3>Craftery</h3>
-        <p>
-          A website created for a local café in Guwahati,
-          exploring its digital presence and customer experience.
-        </p>
-        <div class="chips">
-          <span class="chip">Web Design</span>
-          <span class="chip">Website</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="panel project-card" data-category="prototype">
-      <div class="project-art infra">
-        <strong>INFRA / REACH</strong>
-        <small>02 / MOBILITY CONCEPT</small>
-      </div>
-      <div class="project-content">
-        <div class="project-status">EARLY-STAGE PROTOTYPE</div>
-        <h3>Infra Reach</h3>
-        <p>
-          A mobility and accessibility concept exploring
-          technology-driven transportation solutions.
-        </p>
-        <div class="chips">
-          <span class="chip">Innovation</span>
-          <span class="chip">Prototype</span>
-        </div>
-      </div>
-    </article>
-
-    <article class="panel project-card" data-category="web">
-      <div class="project-art portfolio">
-        <strong>A/ DIGITAL LAB</strong>
-        <small>03 / PERSONAL PORTFOLIO</small>
-      </div>
-      <div class="project-content">
-        <div class="project-status">INTERACTIVE WEBSITE</div>
-        <h3>The Digital Lab</h3>
-        <p>
-          An interactive developer portfolio featuring
-          canvas graphics, a terminal and a command palette.
-        </p>
-        <div class="chips">
-          <span class="chip">HTML</span>
-          <span class="chip">CSS</span>
-          <span class="chip">JavaScript</span>
-        </div>
-        <a class="project-link"
-          href="https://github.com/aaquif0731/aaquif0731.github.io"
-          target="_blank" rel="noopener noreferrer">
-          Explore source code ↗
+        <a href="index.html" class="brand">
+            A<span>.</span>
         </a>
-      </div>
-    </article>
-
-  </div>
-
-  <div class="buttons">
-    <a class="btn"
-      href="https://github.com/aaquif0731?tab=repositories"
-      target="_blank" rel="noopener noreferrer">
-      All repositories ↗
-    </a>
-  </div>
-</section>
-
-<section class="content-section container" id="lab">
-  <div class="section-index">03 / INTERACTIVE LAB</div>
-  <h2 class="section-title">Talk to my terminal.</h2>
-
-  <p class="section-description">
-    Explore my profile through a browser-based command
-    interface. Type help to discover available commands.
-  </p>
-
-  <div class="terminal">
-    <div class="terminal-header">
-      <span class="dot red"></span>
-      <span class="dot yellow"></span>
-      <span class="dot green"></span>
-      <span class="terminal-name">visitor@aaquif — digital lab</span>
-    </div>
-
-    <div class="terminal-body">
-      <div id="terminalOutput" role="log" aria-live="polite">AAQUIF.DEV — DIGITAL LAB v1.0
---------------------------------
-Welcome to my interactive portfolio.
-Type 'help' to see available commands.
-</div>
-
-      <form class="terminal-input-row" id="terminalForm">
-        <span class="prompt">visitor:~ $</span>
-        <input id="terminalInput" autocomplete="off"
-          spellcheck="false" aria-label="Terminal command"
-          placeholder="Type a command...">
-      </form>
-
-      <div class="command-buttons">
-        <button data-command="help">help</button>
-        <button data-command="whoami">whoami</button>
-        <button data-command="projects">projects</button>
-        <button data-command="skills">skills</button>
-        <button data-command="contact">contact</button>
-        <button data-command="clear">clear</button>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="content-section container" id="about">
-  <div class="section-index">04 / THE PERSON</div>
-  <h2 class="section-title">Always a student.</h2>
-
-  <div class="about-layout">
-    <div>
-      <p class="section-description">
-        I'm Md Aaquif Ansari, a Computer Science and
-        Engineering student at The Assam Royal Global
-        University, Guwahati.
-      </p>
-
-      <p class="section-description">
-        My ambition is to understand the complete journey
-        of a digital product — from the first line of code
-        to the infrastructure that keeps it running.
-      </p>
-
-      <p class="section-description">
-        I'm at the beginning of that journey. I believe
-        in experimenting, asking questions, building
-        practical projects and improving through feedback.
-      </p>
-
-      <div class="chips">
-        <span class="chip">Computer Science</span>
-        <span class="chip">Curious Builder</span>
-        <span class="chip">Open to Learning</span>
-      </div>
-    </div>
-
-    <div class="timeline">
-      <div class="timeline-item">
-        <small>FOUNDATION</small>
-        <h3>Computer Science</h3>
-        <p>B.Tech CSE — learning programming and computing fundamentals.</p>
-      </div>
-
-      <div class="timeline-item">
-        <small>PROJECT EXPLORATION</small>
-        <h3>Websites & Prototypes</h3>
-        <p>Craftery, Infra Reach and my personal digital lab.</p>
-      </div>
-
-      <div class="timeline-item">
-        <small>NEXT CHAPTER</small>
-        <h3>Full-stack Engineering</h3>
-        <p>Learning applications, databases, APIs, Linux and cloud deployment.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="content-section container" id="contact">
-  <div class="panel contact-panel">
-    <div class="section-index">05 / CONNECTION</div>
-    <h2 class="section-title">Let's build something.</h2>
-
-    <p class="section-description">
-      Open to internships, collaborative projects,
-      mentorship and meaningful conversations about technology.
-    </p>
-
-    <div class="buttons">
-      <a href="mailto:aaquif0731@gmail.com"
-        class="btn primary">Start a conversation ↗</a>
-
-      <button class="btn" id="copyEmail">Copy email</button>
-    </div>
-
-    <p id="copyStatus" role="status"
-      style="font-size:12px;color:var(--muted)">
-      aaquif0731@gmail.com
-    </p>
-  </div>
-</section>
-
-</main>
-
-<footer>
-  <div class="container footer-inner">
-    <span>© <span id="year"></span> AAQUIF.DEV</span>
-    <span>LEARN / BUILD / IMPROVE</span>
-    <a href="#home">BACK TO TOP ↑</a>
-  </div>
-</footer>
-
-<dialog id="palette" aria-label="Command palette">
-  <input id="commandSearch"
-    placeholder="Search pages or commands..."
-    aria-label="Search commands">
-
-  <div id="paletteItems"></div>
-
-  <button class="icon-btn close-palette" id="closePalette">
-    Close · Esc
-  </button>
-</dialog>
-
-<script>
-'use strict';
-
-// 01 — Theme management
-
-const root = document.documentElement;
-const themeToggle = document.getElementById('themeToggle');
-
-try {
-  root.dataset.theme = localStorage.getItem('theme') || 'dark';
-} catch {
-  root.dataset.theme = 'dark';
-}
-
-function toggleTheme() {
-  const next = root.dataset.theme === 'light' ? 'dark' : 'light';
-  root.dataset.theme = next;
-  try { localStorage.setItem('theme', next); } catch {}
-}
-
-themeToggle.addEventListener('click', toggleTheme);
-
-
-// 02 — Interactive rotating wireframe sphere
-
-const sphere = document.getElementById('sphere');
-const ctx = sphere.getContext('2d');
-const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-let rotation = 0;
-let pointerX = 0;
-let pointerY = 0;
-
-sphere.addEventListener('pointermove', e => {
-  const rect = sphere.getBoundingClientRect();
-  pointerX = (e.clientX - rect.left) / rect.width - .5;
-  pointerY = (e.clientY - rect.top) / rect.height - .5;
-});
-
-sphere.addEventListener('pointerleave', () => {
-  pointerX = 0;
-  pointerY = 0;
-});
-
-function drawSphere() {
-  const size = sphere.clientWidth;
-  const dpr = Math.min(devicePixelRatio || 1, 2);
-
-  if (sphere.width !== Math.round(size * dpr)) {
-    sphere.width = Math.round(size * dpr);
-    sphere.height = Math.round(size * dpr);
-  }
-
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  ctx.clearRect(0, 0, size, size);
-
-  const radius = size * .35;
-  const cx = size / 2;
-  const cy = size / 2;
-
-  const accent = getComputedStyle(root)
-    .getPropertyValue('--accent').trim();
-
-  function project(lat, lon) {
-    let x = radius * Math.cos(lat) * Math.cos(lon + rotation);
-    let y = radius * Math.sin(lat);
-    let z = radius * Math.cos(lat) * Math.sin(lon + rotation);
-
-    const tilt = .35 + pointerY * .4;
-    const newY = y * Math.cos(tilt) - z * Math.sin(tilt);
-    const newZ = y * Math.sin(tilt) + z * Math.cos(tilt);
-
-    const perspective = 600 / (600 + newZ);
-
-    return [
-      cx + x * perspective,
-      cy + newY * perspective
-    ];
-  }
-
-  ctx.strokeStyle = accent;
-  ctx.lineWidth = .75;
-  ctx.globalAlpha = .55;
-
-  for (let lat = -Math.PI / 2; lat <= Math.PI / 2; lat += Math.PI / 12) {
-    ctx.beginPath();
-    for (let j = 0; j <= 100; j++) {
-      const p = project(lat, j / 100 * Math.PI * 2);
-      if (j === 0) ctx.moveTo(...p);
-      else ctx.lineTo(...p);
-    }
-    ctx.stroke();
-  }
-
-  for (let lon = 0; lon < Math.PI * 2; lon += Math.PI / 10) {
-    ctx.beginPath();
-    for (let j = 0; j <= 60; j++) {
-      const p = project(-Math.PI / 2 + j / 60 * Math.PI, lon);
-      if (j === 0) ctx.moveTo(...p);
-      else ctx.lineTo(...p);
-    }
-    ctx.stroke();
-  }
-
-  ctx.globalAlpha = .15;
-  ctx.beginPath();
-  ctx.arc(cx, cy, radius * 1.25, 0, Math.PI * 2);
-  ctx.stroke();
-
-  ctx.globalAlpha = 1;
-
-  if (!reducedMotion) rotation += .004 + pointerX * .012;
-}
-
-if (ctx) {
-  drawSphere();
-  function sphereLoop() {
-    if (!document.hidden) drawSphere();
-    requestAnimationFrame(sphereLoop);
-  }
-  if (!reducedMotion) requestAnimationFrame(sphereLoop);
-  else window.addEventListener('resize', drawSphere);
-}
-
-
-// 03 — Animated network background
-
-const network = document.getElementById('network');
-const nctx = network.getContext('2d');
-
-let particles = [];
-
-function resizeNetwork() {
-  network.width = network.clientWidth;
-  network.height = network.clientHeight;
-
-  particles = Array.from({ length: 42 }, () => ({
-    x: Math.random() * network.width,
-    y: Math.random() * network.height,
-    vx: (Math.random() - .5) * .25,
-    vy: (Math.random() - .5) * .25
-  }));
-}
-
-function drawNetwork() {
-  nctx.clearRect(0, 0, network.width, network.height);
-  nctx.fillStyle = '#a3e635';
-
-  particles.forEach((p, i) => {
-    if (!reducedMotion) {
-      p.x += p.vx;
-      p.y += p.vy;
-    }
-
-    if (p.x < 0 || p.x > network.width) p.vx *= -1;
-    if (p.y < 0 || p.y > network.height) p.vy *= -1;
-
-    nctx.beginPath();
-    nctx.arc(p.x, p.y, 1.5, 0, Math.PI * 2);
-    nctx.fill();
-
-    for (let j = i + 1; j < particles.length; j++) {
-      const q = particles[j];
-      const d = Math.hypot(p.x - q.x, p.y - q.y);
-
-      if (d < 130) {
-        nctx.strokeStyle = `rgba(163,230,53,${.25 * (1-d/130)})`;
-        nctx.beginPath();
-        nctx.moveTo(p.x, p.y);
-        nctx.lineTo(q.x, q.y);
-        nctx.stroke();
-      }
-    }
-  });
-}
-
-if (nctx) {
-  resizeNetwork();
-  drawNetwork();
-
-  window.addEventListener('resize', () => {
-    resizeNetwork();
-    drawNetwork();
-  });
-
-  function networkLoop() {
-    if (!document.hidden) drawNetwork();
-    requestAnimationFrame(networkLoop);
-  }
-
-  if (!reducedMotion) requestAnimationFrame(networkLoop);
-}
-
-
-// 04 — Functional browser terminal
-
-const output = document.getElementById('terminalOutput');
-const terminalInput = document.getElementById('terminalInput');
-
-const responses = {
-  help:
-    'AVAILABLE COMMANDS\n' +
-    'whoami    — About me\n' +
-    'projects  — Selected work\n' +
-    'skills    — Learning roadmap\n' +
-    'contact   — Contact information\n' +
-    'education — Academic background\n' +
-    'status    — Availability\n' +
-    'date      — Current local date\n' +
-    'clear     — Clear terminal\n' +
-    'theme     — Toggle color theme',
-
-  whoami:
-    'Md Aaquif Ansari\n' +
-    'Computer Science student.\n' +
-    'Curious about web, apps, software and servers.',
-
-  projects:
-    '01. Craftery — Cafe website\n' +
-    '02. Infra Reach — Mobility prototype\n' +
-    '03. The Digital Lab — Interactive portfolio',
-
-  skills:
-    'LEARNING ROADMAP\n' +
-    'HTML / CSS / JavaScript\n' +
-    'Python / Programming fundamentals\n' +
-    'APIs / Databases / Backend\n' +
-    'Linux / Servers / Cloud\n' +
-    'Mobile application development\n' +
-    'These are learning goals, not proficiency claims.',
-
-  contact:
-    'Email: aaquif0731@gmail.com\n' +
-    'GitHub: github.com/aaquif0731',
-
-  education:
-    'B.Tech Computer Science and Engineering\n' +
-    'The Assam Royal Global University\n' +
-    'Guwahati, India',
-
-  status:
-    'Available for internships and learning opportunities.'
-};
-
-function runCommand(raw) {
-  const command = raw.trim().toLowerCase();
-
-  if (!command) return;
-
-  if (command === 'clear') {
-    output.textContent = '';
-  } else {
-    let result;
-
-    if (command === 'date') {
-      result = new Date().toLocaleString();
-    } else if (command === 'theme') {
-      toggleTheme();
-      result = 'Theme updated.';
-    } else {
-      result = Object.hasOwn(responses, command)
-        ? responses[command]
-        : 'Unknown command. Type help for available commands.';
-    }
-
-    output.textContent +=
-      '\nvisitor:~ $ ' + raw + '\n' + result + '\n';
-  }
-
-  terminalInput.value = '';
-  output.scrollTop = output.scrollHeight;
-}
-
-document.getElementById('terminalForm')
-  .addEventListener('submit', e => {
-    e.preventDefault();
-    runCommand(terminalInput.value);
-  });
-
-document.querySelectorAll('[data-command]').forEach(button => {
-  button.addEventListener('click', () => {
-    runCommand(button.dataset.command);
-  });
-});
-
-
-// 05 — Project filtering
-
-document.querySelectorAll('.filter').forEach(button => {
-  button.addEventListener('click', () => {
-
-    document.querySelectorAll('.filter').forEach(b => {
-      b.classList.remove('active');
-      b.setAttribute('aria-pressed', 'false');
-    });
-
-    button.classList.add('active');
-    button.setAttribute('aria-pressed', 'true');
-
-    document.querySelectorAll('.project-card').forEach(card => {
-      card.hidden =
-        button.dataset.filter !== 'all' &&
-        card.dataset.category !== button.dataset.filter;
-    });
-  });
-});
-
-
-// 06 — Command palette
-
-const palette = document.getElementById('palette');
-const search = document.getElementById('commandSearch');
-const items = document.getElementById('paletteItems');
-
-const commands = [
-  { name: 'Go to home', target: '#home' },
-  { name: 'Explore engineering', target: '#engineering' },
-  { name: 'View projects', target: '#work' },
-  { name: 'Open terminal', target: '#lab' },
-  { name: 'About me', target: '#about' },
-  { name: 'Contact me', target: '#contact' },
-  { name: 'Toggle light / dark theme', action: toggleTheme },
-  {
-    name: 'Open GitHub',
-    action: () => window.open(
-      'https://github.com/aaquif0731',
-      '_blank', 'noopener,noreferrer'
-    )
-  }
-];
-
-function renderPalette(query = '') {
-  items.replaceChildren();
-
-  commands.filter(c =>
-    c.name.toLowerCase().includes(query.toLowerCase())
-  ).forEach(command => {
-    const button = document.createElement('button');
-    button.className = 'palette-item';
-    button.textContent = command.name + '  ↗';
-
-    button.addEventListener('click', () => {
-      palette.close();
-
-      if (command.target) {
-        document.querySelector(command.target)
-          .scrollIntoView({ behavior: reducedMotion ? 'auto' : 'smooth' });
-      } else {
-        command.action();
-      }
-    });
-
-    items.appendChild(button);
-  });
-}
-
-function openPalette() {
-  if (palette.open) return;
-  search.value = '';
-  renderPalette();
-  palette.showModal();
-  search.focus();
-}
-
-document.getElementById('openPalette')
-  .addEventListener('click', openPalette);
-
-document.getElementById('closePalette')
-  .addEventListener('click', () => palette.close());
-
-search.addEventListener('input', () => renderPalette(search.value));
-
-search.addEventListener('keydown', e => {
-  if (e.key === 'Enter') {
-    items.querySelector('button')?.click();
-  }
-});
-
-document.addEventListener('keydown', e => {
-  if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
-    e.preventDefault();
-    if (palette.open) palette.close();
-    else openPalette();
-  }
-});
-
-
-// 07 — Scroll reveal animations
-
-if ('IntersectionObserver' in window && !reducedMotion) {
-  const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: .1 });
-
-  document.querySelectorAll('.reveal')
-    .forEach(el => observer.observe(el));
-} else {
-  document.querySelectorAll('.reveal')
-    .forEach(el => el.classList.add('visible'));
-}
-
-
-// 08 — Contact and footer
-
-document.getElementById('copyEmail')
-  .addEventListener('click', async () => {
-    const status = document.getElementById('copyStatus');
-
-    try {
-      await navigator.clipboard.writeText('aaquif0731@gmail.com');
-      status.textContent = 'Email copied to clipboard.';
-    } catch {
-      status.textContent = 'Copy manually: aaquif0731@gmail.com';
-    }
-  });
-
-document.getElementById('year').textContent =
-  new Date().getFullYear();
-
-</script>
+
+        <div class="navigation-label">
+            INDEPENDENT DIGITAL EXPERIENCE
+        </div>
+
+        <nav aria-label="Main navigation">
+
+            <a href="profile.html">
+                Profile
+            </a>
+
+            <a href="https://github.com/aaquif0731"
+               target="_blank"
+               rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+        </nav>
+
+    </header>
+
+    <main id="main">
+
+        <!-- Landing Experience -->
+
+        <section class="landing" id="landing">
+
+            <div class="ambient-glow"></div>
+
+            <div class="particle-stage">
+
+                <canvas id="particleCanvas"
+                        aria-hidden="true">
+                </canvas>
+
+                <div class="particle-core"></div>
+
+                <div class="stage-label">
+                    FIG. 01 — DIGITAL CONSCIOUSNESS
+                </div>
+
+            </div>
+
+            <div class="landing-content">
+
+                <div class="identity">
+
+                    <span class="status-dot"></span>
+
+                    MD AAQUIF ANSARI
+
+                </div>
+
+                <h1>
+                    Beyond the<br>
+                    <span>résumé.</span>
+                </h1>
+
+                <p class="introduction">
+
+                    Computer Science student.
+                    Curious builder.
+                    Aspiring software engineer.
+
+                </p>
+
+                <p class="description">
+
+                    An interactive journey through my
+                    education, experience, projects
+                    and ambitions.
+
+                </p>
+
+                <div class="landing-actions">
+
+                    <button id="exploreButton"
+                            class="button button-primary">
+
+                        Explore my world
+
+                        <span aria-hidden="true">↗</span>
+
+                    </button>
+
+                    <a href="profile.html"
+                       class="button button-secondary">
+
+                        View professional profile
+
+                    </a>
+
+                </div>
+
+                <div class="experience-note">
+
+                    <span>Explore freely.</span>
+
+                    <span>Listen or read.</span>
+
+                    <span>At your own pace.</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Interactive Experience -->
+
+        <section id="experience"
+                 class="experience"
+                 hidden>
+
+            <div class="experience-header">
+
+                <button id="backButton"
+                        class="text-button">
+
+                    ← Back to home
+
+                </button>
+
+                <div class="experience-status">
+
+                    <span class="status-dot"></span>
+
+                    DIGITAL IDENTITY
+
+                </div>
+
+                <a href="profile.html"
+                   class="text-button">
+
+                    Full profile ↗
+
+                </a>
+
+            </div>
+
+            <div class="experience-layout">
+
+                <!-- Digital Avatar -->
+
+                <div class="avatar-panel">
+
+                    <canvas id="avatarCanvas"
+                            aria-hidden="true">
+                    </canvas>
+
+                    <div class="avatar-identity">
+
+                        <h2>Md Aaquif Ansari</h2>
+
+                        <p>Interactive digital avatar</p>
+
+                    </div>
+
+                    <div id="voiceStatus"
+                         class="voice-status"
+                         role="status">
+
+                        Audio is off
+
+                    </div>
+
+                </div>
+
+                <!-- Professional Information -->
+
+                <div class="information-panel">
+
+                    <div id="topicLabel"
+                         class="topic-label">
+
+                        01 / INTRODUCTION
+
+                    </div>
+
+                    <h2 id="topicTitle">
+
+                        Get to know me.
+
+                    </h2>
+
+                    <div id="topicContent"
+                         class="topic-content"
+                         aria-live="polite">
+
+                        I'm Md Aaquif Ansari,
+                        a Computer Science and
+                        Engineering student exploring
+                        software, technology,
+                        entrepreneurship and innovation.
+
+                    </div>
+
+                    <!-- Audio Controls -->
+
+                    <div class="audio-controls">
+
+                        <button id="listenButton"
+                                class="audio-button">
+
+                            ▶ Listen
+
+                        </button>
+
+                        <button id="pauseButton"
+                                class="audio-button">
+
+                            Ⅱ Pause
+
+                        </button>
+
+                        <button id="stopButton"
+                                class="audio-button">
+
+                            ■ Stop
+
+                        </button>
+
+                        <label for="voiceSpeed">
+
+                            Speed
+
+                        </label>
+
+                        <select id="voiceSpeed">
+
+                            <option value="0.8">0.8×</option>
+
+                            <option value="1" selected>
+                                1×
+                            </option>
+
+                            <option value="1.2">1.2×</option>
+
+                            <option value="1.5">1.5×</option>
+
+                        </select>
+
+                    </div>
+
+                    <p class="audio-disclosure">
+
+                        Optional synthetic voice narration.
+                        Read or listen — your choice.
+
+                    </p>
+
+                    <!-- Topic Selection -->
+
+                    <div class="topic-navigation">
+
+                        <h3>
+
+                            What would you like to know?
+
+                        </h3>
+
+                        <div class="topic-grid">
+
+                            <button data-topic="about">
+
+                                <span>01</span>
+                                About me
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="education">
+
+                                <span>02</span>
+                                Education
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="experience">
+
+                                <span>03</span>
+                                Experience
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="skills">
+
+                                <span>04</span>
+                                Technical skills
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="projects">
+
+                                <span>05</span>
+                                Projects
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="certifications">
+
+                                <span>06</span>
+                                Certifications
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="entrepreneurship">
+
+                                <span>07</span>
+                                Entrepreneurship
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="ambitions">
+
+                                <span>08</span>
+                                Career ambitions
+                                <span>↗</span>
+
+                            </button>
+
+                            <button data-topic="contact">
+
+                                <span>09</span>
+                                Contact
+                                <span>↗</span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="footer">
+
+        <div class="footer-location">
+
+            <span class="status-dot"></span>
+
+            GUWAHATI, INDIA
+
+        </div>
+
+        <div class="footer-socials">
+
+            <a href="https://github.com/aaquif0731"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                GitHub
+
+            </a>
+
+            <a href="https://www.linkedin.com/in/mdaaquifansari"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                LinkedIn
+
+            </a>
+
+            <a href="mailto:aaquif0731@gmail.com">
+
+                Email
+
+            </a>
+
+        </div>
+
+        <div class="footer-credit">
+
+            © <span id="year">2026</span> AAQUIF
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript Modules -->
+
+    <script src="js/particles.js" defer></script>
+
+    <script src="js/voice.js" defer></script>
+
+    <script src="js/app.js" defer></script>
 
 </body>
 </html>
