@@ -1,0 +1,1502 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+      content="Professional portfolio of Md Aaquif Ansari — education, experience, projects, technical skills and achievements.">
+
+<meta name="theme-color" content="#080809">
+
+<title>Professional Profile | Md Aaquif Ansari</title>
+
+<link rel="preconnect"
+      href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+      href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet">
+
+<style>
+
+/* =========================================
+   AAQUIF.DEV — PROFESSIONAL PROFILE
+   ========================================= */
+
+:root {
+    --bg: #080809;
+    --card: #101012;
+    --text: #f1f1f4;
+    --muted: #a2a2ad;
+    --border: #29292e;
+    --accent: #dce6ff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 5px;
+}
+
+::selection {
+    background: white;
+    color: black;
+}
+
+.container {
+    width: min(1120px, 90%);
+    margin: auto;
+}
+
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 20px;
+    z-index: 100;
+    background: white;
+    color: black;
+    padding: 15px;
+}
+
+.skip-link:focus {
+    top: 15px;
+}
+
+/* Navigation */
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(8,8,9,0.94);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navigation {
+    min-height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 35px;
+    font-weight: 700;
+    letter-spacing: -4px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+nav a:hover {
+    color: white;
+}
+
+.menu-toggle {
+    display: none;
+    color: white;
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Hero */
+
+.hero {
+    padding: 100px 0 70px;
+    position: relative;
+}
+
+.eyebrow {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    line-height: 1.8;
+}
+
+.hero h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(52px, 8vw, 108px);
+    font-weight: 400;
+    letter-spacing: -0.075em;
+    line-height: 1;
+    margin: 24px 0;
+}
+
+.hero h1 span {
+    color: #777780;
+}
+
+.hero-subtitle {
+    color: #c6c6cf;
+    font-size: clamp(16px, 2vw, 22px);
+    line-height: 1.7;
+    max-width: 800px;
+}
+
+.hero-description {
+    color: var(--muted);
+    max-width: 680px;
+    font-size: 15px;
+    line-height: 1.9;
+    margin: 20px 0;
+}
+
+.location {
+    font-size: 12px;
+    color: var(--muted);
+    margin: 25px 0;
+}
+
+.dot {
+    display: inline-block;
+    width: 7px;
+    height: 7px;
+    background: #c7d9ff;
+    border-radius: 50%;
+    margin-right: 8px;
+    box-shadow: 0 0 10px #c7d9ff50;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 13px 22px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    font-size: 12px;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.btn-primary {
+    background: #f1f1f4;
+    color: #080809;
+}
+
+.btn-secondary {
+    background: var(--card);
+    color: var(--text);
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    border-color: #777;
+}
+
+/* Quick facts */
+
+.facts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.fact {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.fact strong {
+    display: block;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    font-weight: 500;
+    letter-spacing: -1.5px;
+}
+
+.fact span {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* Sections */
+
+section {
+    padding: 65px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.section-heading {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 5vw, 55px);
+    font-weight: 400;
+    letter-spacing: -0.05em;
+    margin: 15px 0 30px;
+}
+
+.section-description {
+    max-width: 750px;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* Project cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 18px;
+}
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: border-color 0.3s;
+}
+
+.project-card:hover {
+    border-color: #777;
+}
+
+.project-art {
+    min-height: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    padding: 25px;
+}
+
+.project-art h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 5vw, 48px);
+    letter-spacing: -2px;
+    margin: 0;
+    z-index: 1;
+}
+
+.project-art span {
+    font-size: 9px;
+    letter-spacing: 3px;
+    margin-top: 12px;
+    z-index: 1;
+}
+
+.craftery-art {
+    background: radial-gradient(
+        circle, #303a2c, #141a14
+    );
+    color: #dbe5d4;
+}
+
+.craftery-art::before {
+    content: '';
+    position: absolute;
+    width: 170px;
+    height: 170px;
+    border: 1px solid #a8b5a340;
+    border-radius: 50%;
+}
+
+.infra-art {
+    background:
+        repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 35px,
+            #ffffff08 36px,
+            transparent 37px
+        ),
+        #101c2b;
+    color: #e0eaff;
+}
+
+.portfolio-art {
+    background: radial-gradient(
+        circle, #333640, #080809 70%
+    );
+    color: #e8ebf5;
+}
+
+.portfolio-art::before {
+    content: '';
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 1px dashed #ffffff35;
+    box-shadow: 0 0 60px #ffffff0c;
+}
+
+.project-content {
+    padding: 26px;
+}
+
+.project-content h3 {
+    font-size: 21px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.project-content p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 18px 0;
+}
+
+.tag {
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 7px 11px;
+    color: #bcbcc5;
+    font-size: 10px;
+}
+
+.project-link {
+    display: inline-block;
+    font-size: 12px;
+    margin-top: 10px;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+/* Education and Experience */
+
+.timeline {
+    position: relative;
+    border-left: 1px solid #414147;
+    margin: 35px 0 0 5px;
+    padding-left: 30px;
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 35px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -35px;
+    top: 7px;
+    width: 9px;
+    height: 9px;
+    background: #dce6ff;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #dce6ff40;
+}
+
+.date {
+    color: var(--muted);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+
+.timeline-item h3 {
+    font-size: 20px;
+    font-weight: 500;
+    margin: 12px 0 8px;
+}
+
+.timeline-item h4 {
+    color: #c0c0ca;
+    font-size: 13px;
+    font-weight: 400;
+    margin: 0 0 10px;
+}
+
+.timeline-item p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.9;
+    max-width: 700px;
+}
+
+/* Skills */
+
+.skill-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 15px;
+}
+
+.skill-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 25px;
+    border-radius: 14px;
+}
+
+.skill-card h3 {
+    font-size: 17px;
+    font-weight: 500;
+    margin: 0 0 15px;
+}
+
+.skill-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Certifications */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 15px;
+}
+
+.certificate {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    background: var(--card);
+}
+
+.certificate-number {
+    color: #777780;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.certificate h3 {
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.certificate p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* Contact */
+
+.contact-section {
+    padding: 80px 0;
+}
+
+.contact-section h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(42px, 7vw, 85px);
+    letter-spacing: -0.06em;
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 20px 0;
+}
+
+.contact-email {
+    display: inline-block;
+    font-size: clamp(15px, 3vw, 24px);
+    color: #dce6ff;
+    overflow-wrap: anywhere;
+    margin-top: 15px;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+footer {
+    padding: 30px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.footer-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Mobile */
+
+@media (max-width: 850px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        right: 0;
+        padding: 25px 5%;
+        background: #101012;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    nav a {
+        padding: 8px 0;
+        font-size: 14px;
+    }
+
+    .facts {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        padding: 65px 0 40px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    section {
+        padding: 45px 0;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .skill-grid,
+    .certificate-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .fact {
+        padding: 20px;
+    }
+
+    .fact strong {
+        font-size: 24px;
+    }
+
+    .project-art {
+        min-height: 190px;
+    }
+
+    .actions .btn {
+        flex: 1 1 auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        transition: none !important;
+    }
+}
+
+@media print {
+
+    body {
+        background: white;
+        color: black;
+    }
+
+    header,
+    footer,
+    .actions,
+    .project-art,
+    .menu-toggle {
+        display: none !important;
+    }
+
+    section,
+    .hero {
+        padding: 20px 0;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .fact,
+    .project-card,
+    .skill-card,
+    .certificate {
+        background: white;
+        border-color: #ddd;
+        break-inside: avoid;
+    }
+
+    p, span, h4, .date, .eyebrow,
+    .tag, .location, .contact-email {
+        color: #333 !important;
+    }
+}
+
+</style>
+
+</head>
+
+<body>
+
+<a href="#main" class="skip-link">
+    Skip to main content
+</a>
+
+<header>
+
+    <div class="container navigation">
+
+        <a href="index.html"
+           class="logo"
+           aria-label="Aaquif home">
+            A.
+        </a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-controls="navigation"
+                aria-expanded="false">
+            Menu
+        </button>
+
+        <nav id="navigation"
+             aria-label="Professional navigation">
+
+            <a href="#about">About</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#certifications">Credentials</a>
+            <a href="#contact">Contact</a>
+            <a href="index.html">Digital Experience ↗</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+<main id="main" class="container">
+
+    <!-- 01 — Introduction -->
+
+    <section class="hero" id="about">
+
+        <div class="eyebrow">
+            Personal portfolio / Professional profile
+        </div>
+
+        <h1>
+            Md Aaquif<br>
+            Ansari<span>.</span>
+        </h1>
+
+        <div class="hero-subtitle">
+
+            Computer Science & Engineering Student.
+            Aspiring Software Engineer.
+            Curious Builder.
+
+        </div>
+
+        <p class="hero-description">
+
+            I'm exploring software engineering,
+            web and application development,
+            entrepreneurship and emerging technologies.
+
+            My approach is simple:
+            learn continuously, build practically
+            and understand how technology can solve
+            meaningful real-world problems.
+
+        </p>
+
+        <div class="location">
+
+            <span class="dot"></span>
+
+            Guwahati, Assam, India
+
+            · Open to internship opportunities
+
+        </div>
+
+        <div class="actions">
+
+            <a href="#projects"
+               class="btn btn-primary">
+                Explore my work ↗
+            </a>
+
+            <a href="index.html#about"
+               class="btn btn-secondary">
+                Interactive avatar
+            </a>
+
+            <button class="btn btn-secondary"
+                    id="printProfile"
+                    style="cursor:pointer">
+                Print / Save profile
+            </button>
+
+            <a href="mailto:aaquif0731@gmail.com"
+               class="btn btn-secondary">
+                Contact me
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Quick professional overview -->
+
+    <div class="facts">
+
+        <div class="fact">
+            <strong>2025–29</strong>
+            <span>B.Tech Computer Science</span>
+        </div>
+
+        <div class="fact">
+            <strong>03</strong>
+            <span>Featured projects and initiatives</span>
+        </div>
+
+        <div class="fact">
+            <strong>30 days</strong>
+            <span>Full-stack development training</span>
+        </div>
+
+        <div class="fact">
+            <strong>EDC</strong>
+            <span>Executive Member</span>
+        </div>
+
+    </div>
+
+    <!-- 02 — Projects -->
+
+    <section id="projects">
+
+        <div class="eyebrow">
+            01 / Selected work
+        </div>
+
+        <h2 class="section-heading">
+            Ideas into experiences.
+        </h2>
+
+        <div class="project-grid">
+
+            <article class="project-card">
+
+                <div class="project-art craftery-art">
+                    <h3>Craftery</h3>
+                    <span>LOCAL CAFÉ WEBSITE</span>
+                </div>
+
+                <div class="project-content">
+
+                    <div class="eyebrow">
+                        Project 01
+                    </div>
+
+                    <h3>Craftery Café Website</h3>
+
+                    <p>
+                        A website created for a local café
+                        in Guwahati, exploring business
+                        requirements, digital presentation
+                        and web development.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Web Design</span>
+                        <span class="tag">Web Development</span>
+                        <span class="tag">Local Business</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="project-card">
+
+                <div class="project-art infra-art">
+                    <h3>Infra Reach.</h3>
+                    <span>MOBILITY & ACCESSIBILITY</span>
+                </div>
+
+                <div class="project-content">
+
+                    <div class="eyebrow">
+                        Project 02
+                    </div>
+
+                    <h3>Infra Reach</h3>
+
+                    <p>
+                        An early-stage entrepreneurial
+                        initiative exploring mobility,
+                        accessibility and infrastructure
+                        challenges.
+
+                        Currently at the concept and
+                        initial website prototype stage.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">Entrepreneurship</span>
+                        <span class="tag">Mobility</span>
+                        <span class="tag">Concept Stage</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="project-card">
+
+                <div class="project-art portfolio-art">
+                    <h3>AAQUIF.DEV</h3>
+                    <span>DIGITAL IDENTITY</span>
+                </div>
+
+                <div class="project-content">
+
+                    <div class="eyebrow">
+                        Project 03
+                    </div>
+
+                    <h3>Interactive Digital Portfolio</h3>
+
+                    <p>
+                        An immersive personal website
+                        combining procedural particle
+                        graphics, synthetic narration,
+                        interactive professional information
+                        and responsive web design.
+                    </p>
+
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">Canvas API</span>
+                        <span class="tag">Speech Synthesis</span>
+                    </div>
+
+                    <a href="index.html"
+                       class="project-link">
+                        Launch experience ↗
+                    </a>
+
+                    <br>
+
+                    <a href="https://github.com/aaquif0731/aaquif0731.github.io"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="project-link">
+                        View source code ↗
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+        <div class="actions">
+
+            <a href="https://github.com/aaquif0731"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-secondary">
+                Explore GitHub ↗
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- 03 — Experience -->
+
+    <section id="experience">
+
+        <div class="eyebrow">
+            02 / Professional exposure
+        </div>
+
+        <h2 class="section-heading">
+            Beyond the classroom.
+        </h2>
+
+        <div class="timeline">
+
+            <article class="timeline-item">
+
+                <div class="date">
+                    August 2026 — Present
+                </div>
+
+                <h3>Entrepreneurship Development Cell</h3>
+
+                <h4>Executive Member</h4>
+
+                <p>
+                    Contributing to entrepreneurship
+                    activities, event planning, workshops,
+                    competitions and student engagement
+                    at The Assam Royal Global University.
+                </p>
+
+            </article>
+
+            <article class="timeline-item">
+
+                <div class="date">
+                    2026
+                </div>
+
+                <h3>Denvey EduGrow</h3>
+
+                <h4>
+                    Full Stack Development —
+                    Summer Training & Internship
+                </h4>
+
+                <p>
+                    Completed a 30-day programme
+                    involving instructor-led training,
+                    hands-on labs, assignments,
+                    assessments and project work.
+                </p>
+
+            </article>
+
+            <article class="timeline-item">
+
+                <div class="date">
+                    2026
+                </div>
+
+                <h3>Careers360</h3>
+
+                <h4>Campus Ambassador Programme</h4>
+
+                <p>
+                    Participated in the campus ambassador
+                    programme, gaining exposure to
+                    student engagement and communication.
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- 04 — Education -->
+
+    <section id="education">
+
+        <div class="eyebrow">
+            03 / Academic journey
+        </div>
+
+        <h2 class="section-heading">
+            Building my foundation.
+        </h2>
+
+        <div class="timeline">
+
+            <article class="timeline-item">
+
+                <div class="date">
+                    2025 — 2029
+                </div>
+
+                <h3>
+                    The Assam Royal Global University
+                </h3>
+
+                <h4>
+                    Bachelor of Technology —
+                    Computer Science and Engineering
+                </h4>
+
+                <p>
+                    Currently pursuing undergraduate
+                    studies in computer science,
+                    programming, data structures,
+                    computer architecture and
+                    software engineering fundamentals.
+                </p>
+
+            </article>
+
+            <article class="timeline-item">
+
+                <div class="date">
+                    2022 — 2024
+                </div>
+
+                <h3>B. Borooah College</h3>
+
+                <h4>Higher Secondary — Science</h4>
+
+            </article>
+
+            <article class="timeline-item">
+
+                <div class="date">
+                    2008 — 2022
+                </div>
+
+                <h3>Blue Bell School</h3>
+
+                <h4>School Education</h4>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- 05 — Skills -->
+
+    <section id="skills">
+
+        <div class="eyebrow">
+            04 / Technical capabilities
+        </div>
+
+        <h2 class="section-heading">
+            My evolving toolkit.
+        </h2>
+
+        <p class="section-description">
+
+            Developing practical skills through
+            academic studies, training and
+            personal projects.
+
+        </p>
+
+        <div class="skill-grid">
+
+            <article class="skill-card">
+
+                <h3>Programming Foundations</h3>
+
+                <div class="tags">
+                    <span class="tag">C</span>
+                    <span class="tag">C++</span>
+                    <span class="tag">Python Fundamentals</span>
+                    <span class="tag">Programming Logic</span>
+                    <span class="tag">Problem Solving</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Web Development</h3>
+
+                <div class="tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Responsive Design</span>
+                    <span class="tag">Full-stack Foundations</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Computer Science</h3>
+
+                <div class="tags">
+                    <span class="tag">Data Structures</span>
+                    <span class="tag">Algorithms</span>
+                    <span class="tag">Computer Architecture</span>
+                    <span class="tag">CS Fundamentals</span>
+                </div>
+
+            </article>
+
+            <article class="skill-card">
+
+                <h3>Currently Exploring</h3>
+
+                <div class="tags">
+                    <span class="tag">Backend Development</span>
+                    <span class="tag">APIs</span>
+                    <span class="tag">Databases</span>
+                    <span class="tag">Cloud Infrastructure</span>
+                    <span class="tag">Servers</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">Application Development</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- 06 — Certifications -->
+
+    <section id="certifications">
+
+        <div class="eyebrow">
+            05 / Credentials and participation
+        </div>
+
+        <h2 class="section-heading">
+            Always learning.
+        </h2>
+
+        <div class="certificate-grid">
+
+            <article class="certificate">
+
+                <div class="certificate-number">
+                    CREDENTIAL / 01
+                </div>
+
+                <h3>
+                    Summer Training & Internship 2026
+                </h3>
+
+                <p>
+                    Denvey EduGrow<br>
+                    Full Stack Development
+                </p>
+
+                <span class="tag">Completed</span>
+
+            </article>
+
+            <article class="certificate">
+
+                <div class="certificate-number">
+                    CREDENTIAL / 02
+                </div>
+
+                <h3>AquaSense Hackathon 2026</h3>
+
+                <p>
+                    Technology and collaborative
+                    problem-solving event.
+                </p>
+
+                <span class="tag">Participation</span>
+
+            </article>
+
+            <article class="certificate">
+
+                <div class="certificate-number">
+                    CREDENTIAL / 03
+                </div>
+
+                <h3>
+                    Careers360 Campus Ambassador
+                </h3>
+
+                <p>
+                    Campus Ambassador Programme
+                </p>
+
+                <span class="tag">Participation</span>
+
+            </article>
+
+            <article class="certificate">
+
+                <div class="certificate-number">
+                    CREDENTIAL / 04
+                </div>
+
+                <h3>
+                    9th Annual Youth Internet
+                    Governance Forum India
+                </h3>
+
+                <p>
+                    Youth engagement and
+                    internet governance.
+                </p>
+
+                <span class="tag">Participation</span>
+
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- 07 — Career Interests -->
+
+    <section id="interests">
+
+        <div class="eyebrow">
+            06 / Looking forward
+        </div>
+
+        <h2 class="section-heading">
+            Engineering possibilities.
+        </h2>
+
+        <p class="section-description">
+
+            My long-term ambition is to develop
+            strong engineering expertise and explore
+            the intersection of technology,
+            business and innovation.
+
+            I'm particularly interested in
+            the following areas.
+
+        </p>
+
+        <div class="tags">
+
+            <span class="tag">Software Engineering</span>
+            <span class="tag">Web Development</span>
+            <span class="tag">Application Development</span>
+            <span class="tag">Backend Systems</span>
+            <span class="tag">Cloud Infrastructure</span>
+            <span class="tag">FinTech</span>
+            <span class="tag">Quantitative Engineering</span>
+            <span class="tag">Entrepreneurship</span>
+
+        </div>
+
+    </section>
+
+    <!-- 08 — Contact -->
+
+    <section class="contact-section" id="contact">
+
+        <div class="eyebrow">
+            07 / Get in touch
+        </div>
+
+        <h2>
+            Let's build<br>
+            something meaningful.
+        </h2>
+
+        <p class="section-description">
+
+            Open to internships, collaborations,
+            mentorship and professional connections.
+
+        </p>
+
+        <a href="mailto:aaquif0731@gmail.com"
+           class="contact-email">
+
+            aaquif0731@gmail.com ↗
+
+        </a>
+
+        <div class="actions">
+
+            <a href="https://www.linkedin.com/in/mdaaquifansari"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-secondary">
+
+                LinkedIn ↗
+
+            </a>
+
+            <a href="https://github.com/aaquif0731"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="btn btn-secondary">
+
+                GitHub ↗
+
+            </a>
+
+            <a href="index.html"
+               class="btn btn-primary">
+
+                Digital Experience ↗
+
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <div class="container footer-content">
+
+        <span>
+            © <span id="year">2026</span>
+            Md Aaquif Ansari
+        </span>
+
+        <div class="footer-links">
+
+            <a href="#about">Back to top ↑</a>
+
+            <a href="index.html">Interactive experience</a>
+
+        </div>
+
+    </div>
+
+</footer>
+
+<script>
+
+const menuToggle =
+    document.getElementById("menuToggle");
+
+const navigation =
+    document.getElementById("navigation");
+
+function closeMenu() {
+
+    navigation.classList.remove("open");
+
+    menuToggle.setAttribute(
+        "aria-expanded", "false"
+    );
+
+    menuToggle.textContent = "Menu";
+}
+
+menuToggle.addEventListener("click", () => {
+
+    const open =
+        navigation.classList.toggle("open");
+
+    menuToggle.setAttribute(
+        "aria-expanded", String(open)
+    );
+
+    menuToggle.textContent =
+        open ? "Close" : "Menu";
+});
+
+navigation.querySelectorAll("a")
+    .forEach(link => {
+
+        link.addEventListener(
+            "click", closeMenu
+        );
+    });
+
+document.addEventListener("keydown", event => {
+
+    if (event.key === "Escape" &&
+        navigation.classList.contains("open")) {
+
+        closeMenu();
+
+        menuToggle.focus();
+    }
+});
+
+document.getElementById("printProfile")
+    .addEventListener("click", () => {
+
+        window.print();
+    });
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
